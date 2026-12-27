@@ -11,7 +11,7 @@
 <a href="https://cses.is-cool.dev"><img src="https://img.shields.io/badge/WEBSITE-cses.is--cool.dev-C9A227?style=for-the-badge&labelColor=0B1F3A" alt="Website" /></a>
 <a href="https://www.linkedin.com/company/comsats-software-engineering-society/"><img src="https://img.shields.io/badge/LINKEDIN-Follow%20us-C9A227?style=for-the-badge&labelColor=0B1F3A" alt="LinkedIn" /></a>
 <a href="https://instagram.com/cses.isb"><img src="https://img.shields.io/badge/INSTAGRAM-%40cses.isb-C9A227?style=for-the-badge&labelColor=0B1F3A" alt="Instagram" /></a>
-<a href="mailto:comsatsses@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Write%20to%20us-C9A227?style=for-the-badge&labelColor=0B1F3A" alt="Email" /></a>
+<a href="mailto:cses.isb@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Write%20to%20us-C9A227?style=for-the-badge&labelColor=0B1F3A" alt="Email" /></a>
 
 <br />
 <br />
@@ -74,7 +74,7 @@ The team, the events and everything about the society live at [cses.is-cool.dev]
 
 ## Get in touch
 
-Students, companies and media can reach the society through the Managing Director and the Co Managing Director, or write to [comsatsses@gmail.com](mailto:comsatsses@gmail.com). Sponsors and speakers are always welcome to reach out.
+Students, companies and media can reach the society through the Managing Director and the Co Managing Director, or write to [cses.isb@gmail.com](mailto:cses.isb@gmail.com). Sponsors and speakers are always welcome to reach out.
 
 ## Maintained by
 
